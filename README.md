@@ -6,16 +6,16 @@ Your application is expected to run a Sqlite instance and will be backed up to a
 
 In order for everything to work correctly, you will need to set the following env variables:
 
-- AWS_ACCESS_KEY=<SES key>
-- AWS_SECRET_KEY=<SES secret>
-- DATABASE_PATH=/app/data/<db-name>.db
-- DOCKER_REGISTRY_PASSWORD=<password for Docker>
-- HETZNER_HOST=<ip address>
-- HETZNER_SSH_PRIVATE_KEY=<ssh key>
-- LITESTREAM_ACCESS_KEY_ID=<AWS S3 key>
-- LITESTREAM_SECRET_ACCESS_KEY<AWS S3 secret>
-- PHX_HOST=<your domain.com>
-- REPLICA_URL=<S3 URI> for Litestream
+- AWS_ACCESS_KEY="SES key"
+- AWS_SECRET_KEY="SES secret"
+- DATABASE_PATH="/app/data/db-name.db"
+- DOCKER_REGISTRY_PASSWORD="Docker password"
+- HETZNER_HOST="host IP address"
+- HETZNER_SSH_PRIVATE_KEY="ssh key"
+- LITESTREAM_ACCESS_KEY_ID="AWS S3 key"
+- LITESTREAM_SECRET_ACCESS_KEY="AWS S3 secret"
+- PHX_HOST="domain.com"
+- REPLICA_URL="S3 URI for Litestream bucket"
 - SECRET_KEY_BASE=`mix phx.gen.secret`
 
 These variables will need to be set in your GitHub repos Settings for Actions secrets and variables.
